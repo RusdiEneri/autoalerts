@@ -2,8 +2,8 @@
 
 > Monitor real-time peringatan dini cuaca ekstrem dari **BMKG** (nowcast, 0–6 jam ke depan). Data diambil otomatis setiap 10 menit dari API publik BMKG, ditampilkan langsung di README ini, dan dikirim ke Discord webhook jika ada peringatan baru.
 
-🕒 **Update terakhir:** Minggu, 06 Desember 2026 pukul 01.11.23
-📊 **Peringatan aktif saat ini:** 10
+🕒 **Update terakhir:** Minggu, 06 Desember 2026 pukul 07.16.12
+📊 **Peringatan aktif saat ini:** 6
 📜 **Riwayat peringatan terakhir:** 20
 
 ---
@@ -12,16 +12,12 @@
 
 | Severity | Urgency | Headline & Wilayah | Durasi (WIB) |
 | --- | --- | --- | --- |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Jambi**<br>📍 Jambi<br>Hujan lebat disertai petir akan terjadi pada 06 December 2026, 01:09 WIB di sebagian wilayah Jambi, khususnya di BAHAR SELATAN, MUARA TABIR. Kondisi i...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CJI/2026/12/06/infografis.jpg) | Min, 6 Des, 01.09 – Min, 6 Des, 04.15 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Papua**<br>📍 Papua<br>Hujan lebat disertai petir akan terjadi pada 06 December 2026, 02:40 WIT di sebagian wilayah Papua, khususnya di AIRU, EBUNGFAO, KAUREH, KEMTUK, KEMTU...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CPU/2026/12/06/infografis.jpg) | Min, 6 Des, 00.40 – Min, 6 Des, 02.40 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Sumatera Barat**<br>📍 Sumatera Barat<br>Hujan lebat disertai petir akan terjadi pada 06 December 2026, 00:30 WIB di sebagian wilayah Sumatera Barat, khususnya di AKABILURU, AMPEK ANGKEK, AUR...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CSB/2026/12/06/infografis.jpg) | Min, 6 Des, 00.30 – Min, 6 Des, 04.00 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Riau**<br>📍 Riau<br>Hujan lebat disertai petir akan terjadi pada 06 December 2026, 00:00 WIB di sebagian wilayah Riau, khususnya di BAGAN SINEMBAH, BANGKINANG, BANGKINANG...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CRU/2026/12/05/infografis.jpg) | Min, 6 Des, 00.00 – Min, 6 Des, 02.00 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Sulawesi Selatan**<br>📍 Sulawesi Selatan<br>Hujan lebat disertai petir akan terjadi pada 06 December 2026, 01:20 WITA di sebagian wilayah Sulawesi Selatan, khususnya di AWANGPONE, BAEBUNTA, BAJO...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CSL/2026/12/06/infografis.jpg) | Min, 6 Des, 00.20 – Min, 6 Des, 02.30 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Kalimantan Utara**<br>📍 Kalimantan Utara<br>Hujan lebat disertai petir akan terjadi pada 06 December 2026, 00:40 WITA di sebagian wilayah Kalimantan Utara, khususnya di BETAYAU, BUNYU, KRAYAN, K...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CKU/2026/12/06/infografis.jpg) | Sab, 5 Des, 23.40 – Min, 6 Des, 02.40 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Lampung**<br>📍 Lampung<br>Hujan lebat disertai petir akan terjadi pada 05 December 2026, 23:30 WIB di sebagian wilayah Lampung, khususnya di CUKUH BALAK. Kondisi ini berpotensi...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CLG/2026/12/05/infografis.jpg) | Sab, 5 Des, 23.30 – Min, 6 Des, 01.30 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Nusa Tenggara Barat**<br>📍 Nusa Tenggara Barat<br>Hujan lebat disertai petir akan terjadi pada 05 December 2026, 23:45 WITA di sebagian wilayah Nusa Tenggara Barat, khususnya di LABANGKA, PLAMPANG, PU...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CNB/2026/12/05/infografis.jpg) | Sab, 5 Des, 22.45 – Min, 6 Des, 01.45 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Sumatera Utara**<br>📍 Sumatera Utara<br>Hujan lebat disertai petir akan terjadi pada 05 December 2026, 23:00 WIB di sebagian wilayah Sumatera Utara, khususnya di AEK NABARA BARUMUN, AEK NATA...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CSU/2026/12/05/infografis.jpg) | Sab, 5 Des, 23.00 – Min, 6 Des, 03.00 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Sulawesi Tengah**<br>📍 Sulawesi Tengah<br>Hujan lebat disertai petir akan terjadi pada 05 December 2026, 23:40 WITA di sebagian wilayah Sulawesi Tengah, khususnya di BASIDONDO, BATUDAKA, BIAU,...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CSG/2026/12/05/infografis.jpg) | Sab, 5 Des, 22.40 – Min, 6 Des, 02.00 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Sumatera Utara**<br>📍 Sumatera Utara<br>Hujan lebat disertai petir akan terjadi pada 06 December 2026, 07:00 WIB di sebagian wilayah Sumatera Utara, khususnya di BINJAI SELATAN, KUALA, KUTAL...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CSU/2026/12/06/infografis.jpg) | Min, 6 Des, 07.00 – Min, 6 Des, 10.00 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Sumatera Selatan**<br>📍 Sumatera Selatan<br>Hujan lebat disertai petir akan terjadi pada 06 December 2026, 06:20 WIB di sebagian wilayah Sumatera Selatan, khususnya di BATANG HARI LEKO, TULUNG S...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CSS/2026/12/06/infografis.jpg) | Min, 6 Des, 06.20 – Min, 6 Des, 08.20 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Papua**<br>📍 Papua<br>Hujan lebat disertai petir akan terjadi pada 06 December 2026, 07:45 WIT di sebagian wilayah Papua, khususnya di ABEPURA, BONGGO, BONGGO TIMUR, HERAM,...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CPU/2026/12/06/infografis.jpg) | Min, 6 Des, 05.45 – Min, 6 Des, 07.45 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Gorontalo**<br>📍 Gorontalo<br>Hujan lebat disertai petir akan terjadi pada 06 December 2026, 06:40 WITA di sebagian wilayah Gorontalo, khususnya di DULUPI, TILAMUTA. Kondisi ini be...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CGT/2026/12/06/infografis.jpg) | Min, 6 Des, 05.40 – Min, 6 Des, 07.40 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Lampung**<br>📍 Lampung<br>Hujan lebat disertai petir akan terjadi pada 06 December 2026, 05:30 WIB di sebagian wilayah Lampung, khususnya di LIMAU, RAJA BASA. Kondisi ini berpo...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CLG/2026/12/06/infografis.jpg) | Min, 6 Des, 05.30 – Min, 6 Des, 07.30 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Jawa Timur**<br>📍 Jawa Timur<br>Hujan lebat disertai petir akan terjadi pada 06 December 2026, 05:20 WIB di sebagian wilayah Jawa Timur, khususnya di TAMBAK. Kondisi ini berpotensi m...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CJT/2026/12/06/infografis.jpg) | Min, 6 Des, 05.20 – Min, 6 Des, 08.20 |
 
 ---
 
@@ -29,6 +25,12 @@
 
 | Severity | Headline | Provinsi | Periode Berlaku | Terdeteksi |
 | --- | --- | --- | --- | --- |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Lampung | Lampung | Min, 6 Des, 05.30 – Min, 6 Des, 07.30 | Min, 6 Des, 07.16 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Papua | Papua | Min, 6 Des, 05.45 – Min, 6 Des, 07.45 | Min, 6 Des, 07.16 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Sumatera Utara | Sumatera Utara | Min, 6 Des, 07.00 – Min, 6 Des, 10.00 | Min, 6 Des, 07.16 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Jawa Timur | Jawa Timur | Min, 6 Des, 05.20 – Min, 6 Des, 08.20 | Min, 6 Des, 07.16 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Gorontalo | Gorontalo | Min, 6 Des, 05.40 – Min, 6 Des, 07.40 | Min, 6 Des, 07.16 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Sumatera Selatan | Sumatera Selatan | Min, 6 Des, 06.20 – Min, 6 Des, 08.20 | Min, 6 Des, 07.16 |
 | 🟡 Moderate | Hujan Lebat disertai Petir di Sulawesi Tengah | Sulawesi Tengah | Sab, 5 Des, 22.40 – Min, 6 Des, 02.00 | Min, 6 Des, 01.11 |
 | 🟡 Moderate | Hujan Lebat disertai Petir di Sumatera Utara | Sumatera Utara | Sab, 5 Des, 23.00 – Min, 6 Des, 03.00 | Min, 6 Des, 01.11 |
 | 🟡 Moderate | Hujan Lebat disertai Petir di Nusa Tenggara Barat | Nusa Tenggara Barat | Sab, 5 Des, 22.45 – Min, 6 Des, 01.45 | Min, 6 Des, 01.11 |
@@ -43,12 +45,6 @@
 | 🟡 Moderate | Hujan Lebat disertai Petir di Sumatera Barat | Sumatera Barat | Sab, 5 Des, 14.30 – Sab, 5 Des, 16.30 | Sab, 5 Des, 16.15 |
 | 🟡 Moderate | Hujan Lebat disertai Petir di Sulawesi Tengah | Sulawesi Tengah | Sab, 5 Des, 12.45 – Sab, 5 Des, 16.00 | Sab, 5 Des, 16.15 |
 | 🟡 Moderate | Hujan Lebat disertai Petir di Sumatera Selatan | Sumatera Selatan | Sab, 5 Des, 13.25 – Sab, 5 Des, 15.30 | Sab, 5 Des, 16.15 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Sulawesi Tenggara | Sulawesi Tenggara | Sab, 5 Des, 13.30 – Sab, 5 Des, 15.30 | Sab, 5 Des, 16.15 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Riau | Riau | Sab, 5 Des, 13.10 – Sab, 5 Des, 16.00 | Sab, 5 Des, 16.15 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Gorontalo | Gorontalo | Sab, 5 Des, 13.17 – Sab, 5 Des, 15.17 | Sab, 5 Des, 16.15 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Sulawesi Selatan | Sulawesi Selatan | Sab, 5 Des, 13.40 – Sab, 5 Des, 15.40 | Sab, 5 Des, 16.15 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Kep. Riau | Kep. Riau | Sab, 5 Des, 13.30 – Sab, 5 Des, 16.00 | Sab, 5 Des, 16.15 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Sulawesi Barat | Sulawesi Barat | Sab, 5 Des, 13.42 – Sab, 5 Des, 16.00 | Sab, 5 Des, 16.15 |
 
 ---
 
