@@ -1,12 +1,24 @@
 {
   "schemaVersion": 3,
   "active": {
-    "gorontalo|hujan lebat dan petir": "26d6e1168d18de274277f260c089ac0a7100e8c1",
-    "jawa timur|hujan lebat dan petir": "53598fdb14a8007461c73ab03d90983d4454a1ee",
-    "lampung|hujan lebat dan petir": "2c04da0c000beefb7f6bd92c4d1836883916de77",
-    "papua|hujan lebat dan petir": "a58c470a624d38d6bc4c58bf87be5040f27b0c91",
-    "sumatera selatan|hujan lebat dan petir": "436c3ff10859fc701fb5df5ec94a3bf199388801",
-    "sumatera utara|hujan lebat dan petir": "f6e78e31edc3e38f206afbc237c9af673937049c"
+    "bali|hujan lebat dan petir": "9060110addbec86dc3fb7d0e0acd57e90caabc0a",
+    "banten|hujan lebat dan petir": "bade3ffb1dd228d39611393af2264ca67fde319f",
+    "bengkulu|hujan lebat dan petir": "f9b784c433b39bdc823819a33aae7405b57f8c39",
+    "di yogyakarta|hujan lebat dan petir": "84cc18db0e6ea4121fdfa0dfc2f9c3053447e9b7",
+    "gorontalo|hujan lebat dan petir": "9210b0f33626e871172b4d6074fd4e6807c159d4",
+    "jakarta|hujan lebat dan petir": "2e22187ddef0d313b909741e12ce7ca08a770234",
+    "jawa barat|hujan lebat dan petir": "4058c5cad3b44a9a1618f3d2931c1ceb739bdefa",
+    "jawa timur|hujan lebat dan petir": "04e13f826fe8ff91736b0e2e47f8e25e3699663a",
+    "kalimantan timur|hujan lebat dan petir": "23ddc0c907b19e3dbbe183485fff66a9dc55cd1e",
+    "maluku|hujan lebat dan petir": "0997679674914668de06f9849caf1d57eee45dec",
+    "nusa tenggara barat|hujan lebat dan petir": "45b50f0d9aa17302ba1cbcb70817635e07bc0cef",
+    "nusa tenggara timur|hujan lebat dan petir": "78a6e839e96e7740ebc4bc16ff766115dda77c2d",
+    "papua barat daya|hujan lebat dan petir": "72b10c8231599d4f73f46935dc14b123be8224d6",
+    "riau|hujan lebat dan petir": "9ad8c916c44ce6b1481f3cdae5ca0b4f748f8809",
+    "sulawesi tengah|hujan lebat dan petir": "19caee8ea369bdaaab3c7dd06693f0f3b7656d32",
+    "sulawesi tenggara|hujan lebat dan petir": "64acb43abaea9582357f9053028e2b312cb0bb68",
+    "sulawesi utara|hujan lebat dan petir": "0438c7b4d57793f8c5bd940276c2a343fd6b5079",
+    "sumatera utara|hujan lebat dan petir": "7738df8e775732a131f2d5be4d5445d120d8c158"
   },
-  "count": 6
+  "count": 18
 }
