@@ -1,20 +1,15 @@
 {
   "schemaVersion": 3,
   "active": {
-    "aceh|hujan lebat dan petir": "84995e572d82e5ec869f4f8f40bc9e830e471dea",
-    "banten|hujan lebat dan petir": "3c07b0fccd40f1179969e4eec1a1c14f7da7e2c7",
-    "kalimantan barat|hujan lebat dan petir": "3a059c217116d2bd849dc0daeebf0a0619a5e3fb",
-    "kalimantan tengah|hujan lebat dan petir": "5a54f4fbc65b3e078c5aa3e4872455f32ddd849d",
-    "kalimantan utara|hujan lebat dan petir": "2da17937f151b9dee4f123ace3bac869400c1d44",
-    "kep. bangka belitung|hujan lebat dan petir": "6772f3932c9b66b900ba77e0173ae7ef092abf8d",
-    "kep. riau|hujan lebat dan petir": "0e36df3b1fd85c9c6bd30ba961ec0a23b19f7046",
-    "papua tengah|hujan lebat dan petir": "8ad635c56b2cc79cd898c4020a73721228d10c6f",
-    "papua|hujan lebat dan petir": "19e57e21d5ffb5cc6da74aed269a83811bbbab66",
-    "riau|hujan lebat dan petir": "ccc1c64716f8113a4c83d9a83b917f6585e01c71",
-    "sulawesi selatan|hujan lebat dan petir": "ccc7a349bab5848e6febf91edaf8ca723b41295e",
-    "sulawesi tenggara|hujan lebat dan petir": "5fa55140a221c21751eccf464cd0c0516a3874ac",
-    "sumatera selatan|hujan lebat dan petir": "834b58ba89de40392c35233d2ade9ce9fd578484",
-    "sumatera utara|hujan lebat dan petir": "9fa596ac830a374dce4b15a3b0e637bfdd4534f0"
+    "kalimantan barat|hujan lebat dan petir": "e0b524d67592aca591c4dc34792f97d792434b59",
+    "kalimantan tengah|hujan lebat dan petir": "2d9107bbb8c21767e7297c5bf6bdbc42369fc239",
+    "kalimantan utara|hujan lebat dan petir": "4d9c1fa51763f0f8e3151b6b87d9fab25a7c6147",
+    "kep. bangka belitung|hujan lebat dan petir": "af9945f3a755b812bf46c30cf1faaf257b010635",
+    "kep. riau|hujan lebat dan petir": "fd5aaa7de6dbe98f4b9225eb947e79013b25df36",
+    "nusa tenggara barat|hujan lebat dan petir": "c73caff8f088d3feb23e8d1a531422f9221236a0",
+    "nusa tenggara timur|hujan lebat dan petir": "52907d8be19326638bcf7ad578d55410a2a30db1",
+    "papua|hujan lebat dan petir": "92e28348e307f6a0ab35fa69b06159d7e79e1439",
+    "sumatera utara|hujan lebat dan petir": "37686d246d09e3066f149dd1392566e7b81f0888"
   },
-  "count": 14
+  "count": 9
 }
