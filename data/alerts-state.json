@@ -1,16 +1,18 @@
 {
   "schemaVersion": 3,
   "active": {
-    "aceh|hujan lebat dan petir": "3496c68dd47486a2adacb3d9da334594f17810e7",
-    "kalimantan tengah|hujan lebat dan petir": "76ddb40e81fac7e81736d40caa21d195d9907d66",
-    "kalimantan utara|hujan lebat dan petir": "4d7afc00b2269777420a353aa2f7870d88b8fe98",
-    "kep. riau|hujan lebat dan petir": "a30a11a82661a3136a589f5d202583faad9125b8",
-    "maluku|hujan lebat dan petir": "b6c2c747d8a357c203f650075a0b642d4714cbc2",
-    "nusa tenggara barat|hujan lebat dan petir": "469b442c81c117f30821c2c29b4e46d774544cff",
-    "riau|hujan lebat dan petir": "6531d2cf41eae5215a822cf04a6e6609937f869c",
-    "sulawesi selatan|hujan lebat dan petir": "8e7d7d813b173fd63d53d89ffa9f2bd6722920e2",
-    "sumatera barat|hujan lebat dan petir": "3dc7b3f196b5cc21feb7931ad6feabaf76caabe5",
-    "sumatera selatan|hujan lebat dan petir": "ec3f4ec905c305cb6dca4c59a62ffdb1a916cf7f"
+    "banten|hujan lebat dan petir": "d4ce95b732d039c3660fe62e71ad99575218eb4e",
+    "jambi|hujan lebat dan petir": "46ca096f15dc425d23416ae2ea808326daa70cb8",
+    "kep. bangka belitung|hujan lebat dan petir": "a61a3704afd48ebeec5e142a44457c4588d1963a",
+    "kep. riau|hujan lebat dan petir": "cd66e41b79656b6d80157ed31dc61c646c72e341",
+    "lampung|hujan lebat dan petir": "62084b827d97ca6e3547c406e68207c2a92f0ee5",
+    "maluku|hujan lebat dan petir": "e358ba75557d85ce1055328a07c255baddbcb8f7",
+    "riau|hujan lebat dan petir": "f831c5c749e8e2fe5dbbf7482549936af0036870",
+    "sulawesi selatan|hujan lebat dan petir": "ec2081412b248560dce06a0719c4b2b3b575c2de",
+    "sulawesi tenggara|hujan lebat dan petir": "e4f1bf2f10671fed2c11fe255c8656a9a82e34f3",
+    "sulawesi utara|hujan lebat dan petir": "dbff6d9f99946760876d2b44349c03ec2ea86ec9",
+    "sumatera barat|hujan lebat dan petir": "ec614cb6ecbdce3e928ff1319cfdbb0e36529961",
+    "sumatera utara|hujan lebat dan petir": "8cc8c476bebd35438a088487f10edc0662d8fd26"
   },
-  "count": 10
+  "count": 12
 }
