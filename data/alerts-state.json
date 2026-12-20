@@ -1,18 +1,19 @@
 {
   "schemaVersion": 3,
   "active": {
-    "banten|hujan lebat dan petir": "d4ce95b732d039c3660fe62e71ad99575218eb4e",
-    "jambi|hujan lebat dan petir": "46ca096f15dc425d23416ae2ea808326daa70cb8",
-    "kep. bangka belitung|hujan lebat dan petir": "a61a3704afd48ebeec5e142a44457c4588d1963a",
-    "kep. riau|hujan lebat dan petir": "cd66e41b79656b6d80157ed31dc61c646c72e341",
-    "lampung|hujan lebat dan petir": "62084b827d97ca6e3547c406e68207c2a92f0ee5",
-    "maluku|hujan lebat dan petir": "e358ba75557d85ce1055328a07c255baddbcb8f7",
+    "banten|hujan lebat dan petir": "e8931f910f75a2382361bc6c4fdebe3ebcc98d9f",
+    "jambi|hujan lebat dan petir": "7386c4762edf7937cc1123ce4e7b3d229d2c1c43",
+    "jawa timur|hujan lebat dan petir": "452b6492d9b6f1869243d7ae552c0d5f071b4aa8",
+    "kep. bangka belitung|hujan lebat dan petir": "1e75aead96f6c5115fb337cef5c433ae945b01a0",
+    "kep. riau|hujan lebat dan petir": "a8c1c0686f7b438650479c6e9c5844819a4b5915",
+    "maluku|hujan lebat dan petir": "17ebb566a49d6b0b08c1b72400c1e977afa82b59",
+    "nusa tenggara barat|hujan lebat dan petir": "bb0818575d6ea4a1d6153481f75637be238735c4",
+    "nusa tenggara timur|hujan lebat dan petir": "716940242d1df176b4e4543ce835a2812b87e3b0",
     "riau|hujan lebat dan petir": "f831c5c749e8e2fe5dbbf7482549936af0036870",
-    "sulawesi selatan|hujan lebat dan petir": "ec2081412b248560dce06a0719c4b2b3b575c2de",
-    "sulawesi tenggara|hujan lebat dan petir": "e4f1bf2f10671fed2c11fe255c8656a9a82e34f3",
-    "sulawesi utara|hujan lebat dan petir": "dbff6d9f99946760876d2b44349c03ec2ea86ec9",
-    "sumatera barat|hujan lebat dan petir": "ec614cb6ecbdce3e928ff1319cfdbb0e36529961",
+    "sulawesi selatan|hujan lebat dan petir": "2b19607d6fe88d6226159932c61f324bc1e9312c",
+    "sulawesi utara|hujan lebat dan petir": "12e288e6c0bb9561e2d1edf79a8fa66749ddf7f9",
+    "sumatera barat|hujan lebat dan petir": "45773f767a9985dde53f8f5f254745653a2e30a8",
     "sumatera utara|hujan lebat dan petir": "8cc8c476bebd35438a088487f10edc0662d8fd26"
   },
-  "count": 12
+  "count": 13
 }
