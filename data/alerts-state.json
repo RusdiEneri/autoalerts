@@ -1,17 +1,18 @@
 {
   "schemaVersion": 3,
   "active": {
-    "aceh|hujan lebat dan petir": "92e0a0cd1f722c1d800846e65d7b1eb4d041156a",
-    "bali|hujan lebat dan petir": "6bdc0a40148234dc06402b9f40bea8eee95bbae5",
-    "bengkulu|hujan lebat dan petir": "0a5bc341757a34739c03b81574ec2343e29b5dbf",
-    "jambi|hujan lebat dan petir": "b25a6e4f985340a797023010fef37c74cd51f362",
-    "kalimantan tengah|hujan lebat dan petir": "5912f494e6b24421a38824112d0c9547a49ae64d",
-    "kep. bangka belitung|hujan lebat dan petir": "beeb75ab02b3d3488220778432beb7840f895d11",
-    "maluku|hujan lebat dan petir": "3752166e77d21789968a89c5cade166d62d9e682",
-    "riau|hujan lebat dan petir": "317b2c3843ad809fa89cfae2626dc20bad2b92db",
-    "sulawesi tenggara|hujan lebat dan petir": "9ca85ab6af7a3d45d11b910ab360942c4fc5da20",
-    "sumatera barat|hujan lebat dan petir": "3745ed8e57a9f6bba02d22a24d0375fdcb6520b5",
-    "sumatera selatan|hujan lebat dan petir": "bcdc52610d7fc7f7e24aba3af04a8c9d181e7f69"
+    "aceh|hujan lebat dan petir": "3a5dff3148f3c2a239b8ff57a602d188b4e55216",
+    "gorontalo|hujan lebat dan petir": "26e0952fc6a80bd93806712a490f95efa1adc900",
+    "kalimantan selatan|hujan lebat dan petir": "1cc782de46c9db7ae6bc3e809b4824baa657e7a4",
+    "kalimantan tengah|hujan lebat dan petir": "de10bd15fc235bf1fdc54fef2d6cb44b249a8f5b",
+    "kalimantan timur|hujan lebat dan petir": "8fcdf078785dea3d5155c3543c39646746200260",
+    "kep. bangka belitung|hujan lebat dan petir": "f42db1cdf20bfbb540a6e25a502edb70ffc7f2d9",
+    "kep. riau|hujan lebat dan petir": "e37ce8bfbe02c1b70c11acfa09ef24ad2f18a807",
+    "lampung|hujan lebat dan petir": "68458c70a01473d6558504773479eebe85b2060a",
+    "sulawesi selatan|hujan lebat dan petir": "f1ffde41dc1e06897245240dd0ca914df7ebd3d7",
+    "sulawesi utara|hujan lebat dan petir": "907dad2abd5fdd20619c35f9b147d23a32bb41c4",
+    "sumatera barat|hujan lebat dan petir": "cdbec40bca1794d4aeaf7bb857bb8216b2790edd",
+    "sumatera utara|hujan lebat dan petir": "68b1b01b9e55cd41cdea90aac6028697b2faa2f1"
   },
-  "count": 11
+  "count": 12
 }
