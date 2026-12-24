@@ -1,18 +1,17 @@
 {
   "schemaVersion": 3,
   "active": {
-    "di yogyakarta|hujan lebat dan petir": "a4be4798bba25d39db37703a40230d9dc20d46c2",
-    "gorontalo|hujan lebat dan petir": "27ecb351b92a3ff2c0ba0b7c2d54bf3a379ba100",
-    "jawa barat|hujan lebat dan petir": "e6be726572bd12bcf315af5b307b66b84511258c",
-    "kep. bangka belitung|hujan lebat dan petir": "7c22df660d63a92138007895988781aec3b72117",
-    "kep. riau|hujan lebat dan petir": "d52b6de4e1c75257fe8276b59472e53df9e738f5",
-    "lampung|hujan lebat dan petir": "8324fbe23e0e4000a174e60970af315f4554eb83",
-    "maluku|hujan lebat dan petir": "3bee6d13b6231bffee65df18132c1d75a2e43278",
-    "nusa tenggara barat|hujan lebat dan petir": "2b708eab9120b611ab654793322b70057c1d9937",
-    "nusa tenggara timur|hujan lebat dan petir": "3f97fe8fd532489241474ae5f1a4139cd2283357",
-    "sulawesi utara|hujan lebat dan petir": "2ef2648c020068f1ce89742a6a29397b406d139b",
-    "sumatera barat|hujan lebat dan petir": "57c677a5684fd0dfdbb8b3cc172b28db7fa0539a",
-    "sumatera selatan|hujan lebat dan petir": "c8d313999a20a40233d7c1d24c71841a6fc98900"
+    "banten|hujan lebat dan petir": "f88cd6cd274e0eda635e4b0193a66cc2f968a6d1",
+    "gorontalo|hujan lebat dan petir": "c81d9df173f252e1fbb05e1a27967e124be00a83",
+    "jawa timur|hujan lebat dan petir": "afac3a1d03dee9f512b6d2986aea14946b70941b",
+    "kep. bangka belitung|hujan lebat dan petir": "7802f0de5fd03ebfb909c08bafb08465c9aff60a",
+    "kep. riau|hujan lebat dan petir": "11dc5e23e5de6cf97d2acb904152df3ca37a82cd",
+    "lampung|hujan lebat dan petir": "c81bb278b383f5e0c54ca91703353a967efd8ac4",
+    "nusa tenggara timur|hujan lebat dan petir": "bfb298f3c9dcc42c69db0ad7e1238d478aaaa828",
+    "papua selatan|hujan lebat dan petir": "2d34c3d30412140c1eece0acd431c8c1a5810d94",
+    "papua|hujan lebat dan petir": "f35e2d99e339d635ff21e4d08c67a084c861cea6",
+    "sulawesi tenggara|hujan lebat dan petir": "29cc6c903ca3c0533407bee50aec4a52598d86ab",
+    "sumatera selatan|hujan lebat dan petir": "b4d8bef66f07fac4936fcb7eacdd5ca8ee4eaa35"
   },
-  "count": 12
+  "count": 11
 }
