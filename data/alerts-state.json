@@ -1,15 +1,10 @@
 {
   "schemaVersion": 3,
   "active": {
-    "banten|hujan lebat dan petir": "16e372a5dd9c07c9b287e1fab6df9eb0e5c4487c",
-    "bengkulu|hujan lebat dan petir": "1ea694610d3b060c454f6a7a69248a7e45fa9daf",
-    "jakarta|hujan lebat dan petir": "73733e7c94f5646b459a91f801f3be1cf8e038ea",
-    "jawa barat|hujan lebat dan petir": "5ea8c077f0f9a7a459049e63fcb2f2414866a67e",
-    "kalimantan tengah|hujan lebat dan petir": "d9bad77c595a65ef8fdc3c2b57f9ab855ae1c2aa",
-    "kep. bangka belitung|hujan lebat dan petir": "a4427308aa15b6f88d367de66a8672823149d610",
-    "papua barat|hujan lebat dan petir": "404e8895b95853a08c875c8f6a381ec4949f532c",
-    "riau|hujan lebat dan petir": "ac48a2c9218b77331ad7c1267ce3a01fdf0b6bec",
-    "sulawesi selatan|hujan lebat dan petir": "f9973a42a02887ffb4a0d9c3b9ab8b6817568482"
+    "kep. riau|hujan lebat dan petir": "27045568ad4c7d838276c3f6bc6459790982f8bc",
+    "maluku|hujan lebat dan petir": "a2b44593e5ecd39db97d5510c5e9240f6bba9194",
+    "riau|hujan lebat dan petir": "28cddcaba8a2322b53b9c6d48e080c5c5a61925e",
+    "sulawesi selatan|hujan lebat dan petir": "7e6f5d3bb652809df12740a96517eab4f64792d2"
   },
-  "count": 9
+  "count": 4
 }

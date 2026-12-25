@@ -2,8 +2,8 @@
 
 > Monitor real-time peringatan dini cuaca ekstrem dari **BMKG** (nowcast, 0–6 jam ke depan). Data diambil otomatis setiap 10 menit dari API publik BMKG, ditampilkan langsung di README ini, dan dikirim ke Discord webhook jika ada peringatan baru.
 
-🕒 **Update terakhir:** Jumat, 25 Desember 2026 pukul 04.10.00
-📊 **Peringatan aktif saat ini:** 9
+🕒 **Update terakhir:** Jumat, 25 Desember 2026 pukul 08.21.05
+📊 **Peringatan aktif saat ini:** 4
 📜 **Riwayat peringatan terakhir:** 20
 
 ---
@@ -12,15 +12,10 @@
 
 | Severity | Urgency | Headline & Wilayah | Durasi (WIB) |
 | --- | --- | --- | --- |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Jakarta**<br>📍 Jakarta<br>Hujan lebat disertai petir akan terjadi pada 25 December 2026, 04:00 WIB di sebagian wilayah Jakarta, khususnya di KEPULAUAN SERIBU SELATAN., KEPULAUA...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CJK/2026/12/25/infografis.jpg) | Jum, 25 Des, 04.00 – Jum, 25 Des, 05.30 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Kep. Bangka Belitung**<br>📍 Kep. Bangka Belitung<br>Hujan lebat disertai petir akan terjadi pada 25 December 2026, 03:50 WIB di sebagian wilayah Kep. Bangka Belitung, khususnya di MENTOK, PARITTIGA. Kon...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CBB/2026/12/25/infografis.jpg) | Jum, 25 Des, 03.50 – Jum, 25 Des, 05.50 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Riau**<br>📍 Riau<br>Hujan lebat disertai petir akan terjadi pada 25 December 2026, 03:40 WIB di sebagian wilayah Riau, khususnya di BATANG TUAKA, ENOK, GAUNG, GAUNG ANAK ...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CRU/2026/12/25/infografis.jpg) | Jum, 25 Des, 03.40 – Jum, 25 Des, 07.00 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Jawa Barat**<br>📍 Jawa Barat<br>Hujan lebat disertai petir akan terjadi pada 25 December 2026, 03:35 WIB di sebagian wilayah Jawa Barat, khususnya di CIEMAS, CIPATUJAH, JAMPANG KULON...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CJB/2026/12/25/infografis.jpg) | Jum, 25 Des, 03.35 – Jum, 25 Des, 06.00 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Banten**<br>📍 Banten<br>Hujan lebat disertai petir akan terjadi pada 25 December 2026, 03:45 WIB di sebagian wilayah Banten, khususnya di ANYAR, BOJONEGARA, CIBEBER, CILEGON,...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CBT/2026/12/25/infografis.jpg) | Jum, 25 Des, 03.45 – Jum, 25 Des, 06.30 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Papua Barat**<br>📍 Papua Barat<br>Hujan lebat disertai petir akan terjadi pada 25 December 2026, 05:15 WIT di sebagian wilayah Papua Barat, khususnya di TELUK ARGUNI ATAS, TELUK ARGUNI...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CPB/2026/12/25/infografis.jpg) | Jum, 25 Des, 03.15 – Jum, 25 Des, 05.15 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Bengkulu**<br>📍 Bengkulu<br>Hujan lebat disertai petir akan terjadi pada 25 December 2026, 03:00 WIB di sebagian wilayah Bengkulu, khususnya di AIR MAJUNTO, KOTA MUKOMUKO, LUBUK ...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CBK/2026/12/25/infografis.jpg) | Jum, 25 Des, 03.00 – Jum, 25 Des, 07.00 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Sulawesi Selatan**<br>📍 Sulawesi Selatan<br>Hujan lebat disertai petir akan terjadi pada 25 December 2026, 04:10 WITA di sebagian wilayah Sulawesi Selatan, khususnya di BANTIMURUNG, BONTOA, CENR...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CSL/2026/12/25/infografis.jpg) | Jum, 25 Des, 03.10 – Jum, 25 Des, 05.10 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Kalimantan Tengah**<br>📍 Kalimantan Tengah<br>Hujan lebat disertai petir akan terjadi pada 25 December 2026, 01:50 WIB di sebagian wilayah Kalimantan Tengah, khususnya di MIRI MANASA, PETAK MALAI,...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CKG/2026/12/25/infografis.jpg) | Jum, 25 Des, 01.50 – Jum, 25 Des, 04.45 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Maluku**<br>📍 Maluku<br>Hujan lebat disertai petir akan terjadi pada 25 December 2026, 09:15 WIT di sebagian wilayah Maluku, khususnya di ARU SELATAN, ARU SELATAN TIMUR, ARU ...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CML/2026/12/25/infografis.jpg) | Jum, 25 Des, 07.15 – Jum, 25 Des, 11.30 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Riau**<br>📍 Riau<br>Hujan lebat disertai petir akan terjadi pada 25 December 2026, 07:00 WIB di sebagian wilayah Riau, khususnya di BATANG GANGSAL, BATANG TUAKA, ENOK, GA...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CRU/2026/12/25/infografis.jpg) | Jum, 25 Des, 07.00 – Jum, 25 Des, 09.30 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Kep. Riau**<br>📍 Kep. Riau<br>Hujan lebat disertai petir akan terjadi pada 25 December 2026, 06:56 WIB di sebagian wilayah Kep. Riau, khususnya di BATAM KOTA, BUNGURAN BARAT, BUNGU...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CKR/2026/12/25/infografis.jpg) | Jum, 25 Des, 06.56 – Jum, 25 Des, 08.10 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Sulawesi Selatan**<br>📍 Sulawesi Selatan<br>Hujan lebat disertai petir akan terjadi pada 25 December 2026, 08:00 WITA di sebagian wilayah Sulawesi Selatan, khususnya di BALOCCI, BANTIMURUNG, MAL...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CSL/2026/12/25/infografis.jpg) | Jum, 25 Des, 07.00 – Jum, 25 Des, 08.30 |
 
 ---
 
@@ -28,11 +23,13 @@
 
 | Severity | Headline | Provinsi | Periode Berlaku | Terdeteksi |
 | --- | --- | --- | --- | --- |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Sulawesi Selatan | Sulawesi Selatan | Jum, 25 Des, 07.00 – Jum, 25 Des, 08.30 | Jum, 25 Des, 04.10 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Riau | Riau | Jum, 25 Des, 07.00 – Jum, 25 Des, 09.30 | Jum, 25 Des, 04.10 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Kep. Riau | Kep. Riau | Jum, 25 Des, 06.56 – Jum, 25 Des, 08.10 | Jum, 25 Des, 08.21 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Maluku | Maluku | Jum, 25 Des, 07.15 – Jum, 25 Des, 11.30 | Jum, 25 Des, 08.21 |
 | 🟡 Moderate | Hujan Lebat disertai Petir di Kalimantan Tengah | Kalimantan Tengah | Jum, 25 Des, 01.50 – Jum, 25 Des, 04.45 | Kam, 24 Des, 22.55 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Sulawesi Selatan | Sulawesi Selatan | Jum, 25 Des, 03.10 – Jum, 25 Des, 05.10 | Jum, 25 Des, 04.10 |
 | 🟡 Moderate | Hujan Lebat disertai Petir di Bengkulu | Bengkulu | Jum, 25 Des, 03.00 – Jum, 25 Des, 07.00 | Kam, 24 Des, 22.55 |
 | 🟡 Moderate | Hujan Lebat disertai Petir di Jawa Barat | Jawa Barat | Jum, 25 Des, 03.35 – Jum, 25 Des, 06.00 | Jum, 25 Des, 04.10 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Riau | Riau | Jum, 25 Des, 03.40 – Jum, 25 Des, 07.00 | Jum, 25 Des, 04.10 |
 | 🟡 Moderate | Hujan Lebat disertai Petir di Papua Barat | Papua Barat | Jum, 25 Des, 03.15 – Jum, 25 Des, 05.15 | Jum, 25 Des, 04.10 |
 | 🟡 Moderate | Hujan Lebat disertai Petir di Banten | Banten | Jum, 25 Des, 03.45 – Jum, 25 Des, 06.30 | Jum, 25 Des, 04.09 |
 | 🟡 Moderate | Hujan Lebat disertai Petir di Kep. Bangka Belitung | Kep. Bangka Belitung | Jum, 25 Des, 03.50 – Jum, 25 Des, 05.50 | Jum, 25 Des, 04.09 |
@@ -46,8 +43,6 @@
 | 🟡 Moderate | Hujan Lebat disertai Petir di Jawa Timur | Jawa Timur | Kam, 24 Des, 21.40 – Jum, 25 Des, 00.20 | Kam, 24 Des, 22.55 |
 | 🟡 Moderate | Hujan Lebat disertai Petir di Nusa Tenggara Barat | Nusa Tenggara Barat | Kam, 24 Des, 21.35 – Kam, 24 Des, 23.30 | Kam, 24 Des, 22.55 |
 | 🟡 Moderate | Hujan Lebat disertai Petir di Sumatera Selatan | Sumatera Selatan | Kam, 24 Des, 22.30 – Jum, 25 Des, 00.30 | Kam, 24 Des, 22.55 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Sulawesi Tenggara | Sulawesi Tenggara | Kam, 24 Des, 22.30 – Jum, 25 Des, 01.30 | Kam, 24 Des, 22.55 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Jawa Tengah | Jawa Tengah | Kam, 24 Des, 22.50 – Jum, 25 Des, 01.00 | Kam, 24 Des, 22.55 |
 
 ---
 
