@@ -1,20 +1,15 @@
 {
   "schemaVersion": 3,
   "active": {
-    "banten|hujan lebat dan petir": "5e796b9963603228f26f8c15fd4b5e526a34d593",
-    "gorontalo|hujan lebat dan petir": "399be8ad03514da7aca144b0d624ecbfe94ddf3e",
-    "jambi|hujan lebat dan petir": "8a08131861220b9d1c8ddd5c8961e3e44368ba1b",
-    "jawa barat|hujan lebat dan petir": "ea01a98be6c55157a3a725f0c31e3c2b4b233665",
-    "kalimantan timur|hujan lebat dan petir": "74c33361016817667f12791990975fc4e29c3a4e",
-    "kalimantan utara|hujan lebat dan petir": "27ad6598394a3477584f1f148d743afbe1612147",
-    "kep. riau|hujan lebat dan petir": "7627850a9bea74fe706f3ff499f646faf182a5db",
-    "papua pegunungan|hujan lebat dan petir": "e8ad26a68dcb15aed444ec604136a0611779d984",
-    "papua|hujan lebat dan petir": "fe18ea3df2f5c37e946d962398213a39aca54e7f",
-    "riau|hujan lebat dan petir": "3e0bcb4de318d94fe9e659728cb23d92611392ee",
-    "sulawesi selatan|hujan lebat dan petir": "d7d47c759121060d8354471e1192180bcb6bfa85",
-    "sulawesi tenggara|hujan lebat dan petir": "5110ea1afd45fceff713e001ca24b8d660caa536",
-    "sumatera barat|hujan lebat dan petir": "d44b698ee0c34675bf501cbe5b48352e9bf4cc9c",
-    "sumatera selatan|hujan lebat dan petir": "5b61e84f77fe7d7d2a159f359b1ece2495c70184"
+    "jawa tengah|hujan lebat dan petir": "01faeb91f7bb6b52536494cf3825a733a766bb98",
+    "kalimantan timur|hujan lebat dan petir": "5406a5be621ac181441d6dd54b27fcc3deb8f9d8",
+    "kalimantan utara|hujan lebat dan petir": "c97131c1acc4a483766deca26f1978c96b2aa27a",
+    "kep. bangka belitung|hujan lebat dan petir": "f198ace72a47405be9be5e7d86ccaefe8f70b6a9",
+    "kep. riau|hujan lebat dan petir": "fb947aa4be56c83be3bc164127812ca76d669ad4",
+    "nusa tenggara barat|hujan lebat dan petir": "1c90672a3b9d93aea980a338040a6203ff796c0f",
+    "papua|hujan lebat dan petir": "7ce261ff0dc082be6320c3a5a133e087204a4672",
+    "riau|hujan lebat dan petir": "cf2ac16bd99307bd7a95b0b038100c6e8d678d34",
+    "sulawesi tenggara|hujan lebat dan petir": "9e7b2135728507ab31e89518d8db80b86ded6d62"
   },
-  "count": 14
+  "count": 9
 }
