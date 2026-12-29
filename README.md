@@ -2,8 +2,8 @@
 
 > Monitor real-time peringatan dini cuaca ekstrem dari **BMKG** (nowcast, 0–6 jam ke depan). Data diambil otomatis setiap 10 menit dari API publik BMKG, ditampilkan langsung di README ini, dan dikirim ke Discord webhook jika ada peringatan baru.
 
-🕒 **Update terakhir:** Senin, 28 Desember 2026 pukul 23.58.09
-📊 **Peringatan aktif saat ini:** 16
+🕒 **Update terakhir:** Selasa, 29 Desember 2026 pukul 07.57.01
+📊 **Peringatan aktif saat ini:** 11
 📜 **Riwayat peringatan terakhir:** 20
 
 ---
@@ -12,22 +12,17 @@
 
 | Severity | Urgency | Headline & Wilayah | Durasi (WIB) |
 | --- | --- | --- | --- |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Maluku Utara**<br>📍 Maluku Utara<br>Hujan lebat disertai petir akan terjadi pada 29 December 2026, 01:52 WIT di sebagian wilayah Maluku Utara, khususnya di KASIRUTA BARAT, KEPULAUAN BOTA...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CMU/2026/12/29/infografis.jpg) | Sen, 28 Des, 23.52 – Sel, 29 Des, 00.52 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Aceh**<br>📍 Aceh<br>Hujan lebat disertai petir akan terjadi pada 28 December 2026, 23:40 WIB di sebagian wilayah Aceh, khususnya di BABUSSALAM, BADAR, BAITURRAHMAN, BAITU...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CAH/2026/12/28/infografis.jpg) | Sen, 28 Des, 23.40 – Sel, 29 Des, 04.11 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Maluku**<br>📍 Maluku<br>Hujan lebat disertai petir akan terjadi pada 29 December 2026, 01:30 WIT di sebagian wilayah Maluku, khususnya di BANDA, DAMER, KEPULAUAN ROMANG, KILM...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CML/2026/12/29/infografis.jpg) | Sen, 28 Des, 23.30 – Sel, 29 Des, 02.30 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Bali**<br>📍 Bali<br>Hujan lebat disertai petir akan terjadi pada 29 December 2026, 00:30 WITA di sebagian wilayah Bali, khususnya di GEROKGAK. Kondisi ini berpotensi meni...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CBL/2026/12/29/infografis.jpg) | Sen, 28 Des, 23.30 – Sel, 29 Des, 02.00 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Kep. Riau**<br>📍 Kep. Riau<br>Hujan lebat disertai petir akan terjadi pada 28 December 2026, 23:30 WIB di sebagian wilayah Kep. Riau, khususnya di TAMBELAN, TELOK SEBONG. Kondisi i...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CKR/2026/12/28/infografis.jpg) | Sen, 28 Des, 23.30 – Sel, 29 Des, 02.30 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Bengkulu**<br>📍 Bengkulu<br>Hujan lebat disertai petir akan terjadi pada 28 December 2026, 23:20 WIB di sebagian wilayah Bengkulu, khususnya di AIR BESI, AIR NAPAL, AIR PADANG, A...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CBK/2026/12/28/infografis.jpg) | Sen, 28 Des, 23.20 – Sel, 29 Des, 02.30 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Sulawesi Tengah**<br>📍 Sulawesi Tengah<br>Hujan lebat disertai petir akan terjadi pada 28 December 2026, 23:55 WITA di sebagian wilayah Sulawesi Tengah, khususnya di AMPIBABO, BALAESANG TANJUN...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CSG/2026/12/28/infografis.jpg) | Sen, 28 Des, 22.55 – Sel, 29 Des, 02.30 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Sumatera Selatan**<br>📍 Sumatera Selatan<br>Hujan lebat disertai petir akan terjadi pada 28 December 2026, 23:00 WIB di sebagian wilayah Sumatera Selatan, khususnya di BELITANG, BENAKAT, BUAY MA...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CSS/2026/12/28/infografis.jpg) | Sen, 28 Des, 23.00 – Sel, 29 Des, 00.30 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Kalimantan Timur**<br>📍 Kalimantan Timur<br>Hujan lebat disertai petir akan terjadi pada 28 December 2026, 23:35 WITA di sebagian wilayah Kalimantan Timur, khususnya di KEMBANG JANGGUT, KENOHAN,...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CKT/2026/12/28/infografis.jpg) | Sen, 28 Des, 22.35 – Sel, 29 Des, 00.20 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Kalimantan Tengah**<br>📍 Kalimantan Tengah<br>Hujan lebat disertai petir akan terjadi pada 28 December 2026, 22:10 WIB di sebagian wilayah Kalimantan Tengah, khususnya di KATINGAN TENGAH. Kondisi ...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CKG/2026/12/28/infografis.jpg) | Sen, 28 Des, 22.10 – Sel, 29 Des, 00.00 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Gorontalo**<br>📍 Gorontalo<br>Hujan lebat disertai petir akan terjadi pada 28 December 2026, 23:00 WITA di sebagian wilayah Gorontalo, khususnya di ANGGREK. Kondisi ini berpotensi ...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CGT/2026/12/28/infografis.jpg) | Sen, 28 Des, 22.00 – Sel, 29 Des, 00.00 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Sulawesi Selatan**<br>📍 Sulawesi Selatan<br>Hujan lebat disertai petir akan terjadi pada 28 December 2026, 23:00 WITA di sebagian wilayah Sulawesi Selatan, khususnya di BAEBUNTA, BALUSU, BARA, B...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CSL/2026/12/28/infografis.jpg) | Sen, 28 Des, 22.00 – Sel, 29 Des, 00.00 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Sulawesi Barat**<br>📍 Sulawesi Barat<br>Hujan lebat disertai petir akan terjadi pada 28 December 2026, 22:00 WITA di sebagian wilayah Sulawesi Barat, khususnya di BAMBANG, BUNTUMALANGKA, KAL...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CSK/2026/12/28/infografis.jpg) | Sen, 28 Des, 21.00 – Sel, 29 Des, 00.00 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Papua**<br>📍 Papua<br>Hujan lebat disertai petir akan terjadi pada 28 December 2026, 22:30 WIT di sebagian wilayah Papua, khususnya di ANGKAISERA, ANOTAUREI, INGGERUS, KEPU...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CPU/2026/12/28/infografis.jpg) | Sen, 28 Des, 20.30 – Sen, 28 Des, 23.30 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Riau**<br>📍 Riau<br>Hujan lebat disertai petir akan terjadi pada 28 December 2026, 20:20 WIB di sebagian wilayah Riau, khususnya di BANGKINANG KOTA, GUNUNGTOAR, KABUN, KA...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CRU/2026/12/28/infografis.jpg) | Sen, 28 Des, 20.20 – Sen, 28 Des, 23.20 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Sumatera Utara**<br>📍 Sumatera Utara<br>Hujan lebat disertai petir akan terjadi pada 28 December 2026, 20:30 WIB di sebagian wilayah Sumatera Utara, khususnya di ANGKOLA TIMUR, BAHOROK, BATA...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CSU/2026/12/28/infografis.jpg) | Sen, 28 Des, 20.30 – Sen, 28 Des, 23.30 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Maluku**<br>📍 Maluku<br>Hujan lebat disertai petir akan terjadi pada 29 December 2026, 09:46 WIT di sebagian wilayah Maluku, khususnya di AMAHAI, ARU SELATAN, ARU SELATAN TIM...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CML/2026/12/29/infografis.jpg) | Sel, 29 Des, 07.46 – Sel, 29 Des, 11.46 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Riau**<br>📍 Riau<br>Hujan lebat disertai petir akan terjadi pada 29 December 2026, 06:50 WIB di sebagian wilayah Riau, khususnya di KUBU, KUBU BABUSSALAM. Kondisi ini ber...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CRU/2026/12/29/infografis.jpg) | Sel, 29 Des, 06.50 – Sel, 29 Des, 10.00 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Kalimantan Selatan**<br>📍 Kalimantan Selatan<br>Hujan lebat disertai petir akan terjadi pada 29 December 2026, 08:00 WITA di sebagian wilayah Kalimantan Selatan, khususnya di PANYIPATAN. Kondisi ini...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CKS/2026/12/29/infografis.jpg) | Sel, 29 Des, 07.00 – Sel, 29 Des, 09.00 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Sulawesi Tengah**<br>📍 Sulawesi Tengah<br>Hujan lebat disertai petir akan terjadi pada 29 December 2026, 07:50 WITA di sebagian wilayah Sulawesi Tengah, khususnya di AMPANA KOTA, AMPANA TETE, ...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CSG/2026/12/29/infografis.jpg) | Sel, 29 Des, 06.50 – Sel, 29 Des, 09.00 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Kep. Riau**<br>📍 Kep. Riau<br>Hujan lebat disertai petir akan terjadi pada 29 December 2026, 06:30 WIB di sebagian wilayah Kep. Riau, khususnya di BELAT, BINTAN PESISIR, BURU, MERA...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CKR/2026/12/29/infografis.jpg) | Sel, 29 Des, 06.30 – Sel, 29 Des, 08.30 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Kalimantan Utara**<br>📍 Kalimantan Utara<br>Hujan lebat disertai petir akan terjadi pada 29 December 2026, 07:17 WITA di sebagian wilayah Kalimantan Utara, khususnya di TANJUNG PALAS TENGAH, TAN...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CKU/2026/12/29/infografis.jpg) | Sel, 29 Des, 06.17 – Sel, 29 Des, 08.30 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Maluku Utara**<br>📍 Maluku Utara<br>Hujan lebat disertai petir akan terjadi pada 29 December 2026, 08:30 WIT di sebagian wilayah Maluku Utara, khususnya di MOROTAI JAYA, TOBELO BARAT. Ko...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CMU/2026/12/29/infografis.jpg) | Sel, 29 Des, 06.30 – Sel, 29 Des, 08.30 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Gorontalo**<br>📍 Gorontalo<br>Hujan lebat disertai petir akan terjadi pada 29 December 2026, 06:55 WITA di sebagian wilayah Gorontalo, khususnya di MONANO. Kondisi ini berpotensi m...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CGT/2026/12/29/infografis.jpg) | Sel, 29 Des, 05.55 – Sel, 29 Des, 08.55 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Kep. Bangka Belitung**<br>📍 Kep. Bangka Belitung<br>Hujan lebat disertai petir akan terjadi pada 29 December 2026, 05:25 WIB di sebagian wilayah Kep. Bangka Belitung, khususnya di BELINYU, PARITTIGA. Ko...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CBB/2026/12/29/infografis.jpg) | Sel, 29 Des, 05.25 – Sel, 29 Des, 07.25 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Kalimantan Timur**<br>📍 Kalimantan Timur<br>Hujan lebat disertai petir akan terjadi pada 29 December 2026, 05:55 WITA di sebagian wilayah Kalimantan Timur, khususnya di BALIKPAPAN TIMUR, GUNUNG ...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CKT/2026/12/29/infografis.jpg) | Sel, 29 Des, 04.55 – Sel, 29 Des, 07.05 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Aceh**<br>📍 Aceh<br>Hujan lebat disertai petir akan terjadi pada 29 December 2026, 04:10 WIB di sebagian wilayah Aceh, khususnya di KRUENG SABEE, PULAU BANYAK, PULAU BANY...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CAH/2026/12/29/infografis.jpg) | Sel, 29 Des, 04.10 – Sel, 29 Des, 08.06 |
 
 ---
 
@@ -35,6 +30,17 @@
 
 | Severity | Headline | Provinsi | Periode Berlaku | Terdeteksi |
 | --- | --- | --- | --- | --- |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Aceh | Aceh | Sel, 29 Des, 04.10 – Sel, 29 Des, 08.06 | Sel, 29 Des, 07.57 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Kalimantan Timur | Kalimantan Timur | Sel, 29 Des, 04.55 – Sel, 29 Des, 07.05 | Sel, 29 Des, 07.57 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Gorontalo | Gorontalo | Sel, 29 Des, 05.55 – Sel, 29 Des, 08.55 | Sel, 29 Des, 07.57 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Maluku Utara | Maluku Utara | Sel, 29 Des, 06.30 – Sel, 29 Des, 08.30 | Sel, 29 Des, 07.57 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Kep. Riau | Kep. Riau | Sel, 29 Des, 06.30 – Sel, 29 Des, 08.30 | Sel, 29 Des, 07.57 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Sulawesi Tengah | Sulawesi Tengah | Sel, 29 Des, 06.50 – Sel, 29 Des, 09.00 | Sel, 29 Des, 07.57 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Riau | Riau | Sel, 29 Des, 06.50 – Sel, 29 Des, 10.00 | Sel, 29 Des, 07.57 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Maluku | Maluku | Sel, 29 Des, 07.46 – Sel, 29 Des, 11.46 | Sel, 29 Des, 07.57 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Kep. Bangka Belitung | Kep. Bangka Belitung | Sel, 29 Des, 05.25 – Sel, 29 Des, 07.25 | Sel, 29 Des, 07.57 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Kalimantan Utara | Kalimantan Utara | Sel, 29 Des, 06.17 – Sel, 29 Des, 08.30 | Sel, 29 Des, 07.57 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Kalimantan Selatan | Kalimantan Selatan | Sel, 29 Des, 07.00 – Sel, 29 Des, 09.00 | Sel, 29 Des, 07.56 |
 | 🟡 Moderate | Hujan Lebat disertai Petir di Sumatera Utara | Sumatera Utara | Sen, 28 Des, 20.30 – Sen, 28 Des, 23.30 | Sen, 28 Des, 23.58 |
 | 🟡 Moderate | Hujan Lebat disertai Petir di Riau | Riau | Sen, 28 Des, 20.20 – Sen, 28 Des, 23.20 | Sen, 28 Des, 23.58 |
 | 🟡 Moderate | Hujan Lebat disertai Petir di Papua | Papua | Sen, 28 Des, 20.30 – Sen, 28 Des, 23.30 | Sen, 28 Des, 23.58 |
@@ -44,17 +50,6 @@
 | 🟡 Moderate | Hujan Lebat disertai Petir di Kalimantan Tengah | Kalimantan Tengah | Sen, 28 Des, 22.10 – Sel, 29 Des, 00.00 | Sen, 28 Des, 23.58 |
 | 🟡 Moderate | Hujan Lebat disertai Petir di Sulawesi Tengah | Sulawesi Tengah | Sen, 28 Des, 22.55 – Sel, 29 Des, 02.30 | Sen, 28 Des, 23.58 |
 | 🟡 Moderate | Hujan Lebat disertai Petir di Bengkulu | Bengkulu | Sen, 28 Des, 23.20 – Sel, 29 Des, 02.30 | Sen, 28 Des, 23.58 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Kep. Riau | Kep. Riau | Sen, 28 Des, 23.30 – Sel, 29 Des, 02.30 | Sen, 28 Des, 23.58 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Bali | Bali | Sen, 28 Des, 23.30 – Sel, 29 Des, 02.00 | Sen, 28 Des, 23.58 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Maluku | Maluku | Sen, 28 Des, 23.30 – Sel, 29 Des, 02.30 | Sen, 28 Des, 23.58 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Kalimantan Timur | Kalimantan Timur | Sen, 28 Des, 22.35 – Sel, 29 Des, 00.20 | Sen, 28 Des, 23.58 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Sumatera Selatan | Sumatera Selatan | Sen, 28 Des, 23.00 – Sel, 29 Des, 00.30 | Sen, 28 Des, 23.58 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Aceh | Aceh | Sen, 28 Des, 23.40 – Sel, 29 Des, 04.11 | Sen, 28 Des, 23.58 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Maluku Utara | Maluku Utara | Sen, 28 Des, 23.52 – Sel, 29 Des, 00.52 | Sen, 28 Des, 23.58 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Papua | Papua | Sen, 28 Des, 11.15 – Sen, 28 Des, 13.15 | Sen, 28 Des, 13.12 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Jawa Tengah | Jawa Tengah | Sen, 28 Des, 12.30 – Sen, 28 Des, 14.30 | Sen, 28 Des, 13.12 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Nusa Tenggara Barat | Nusa Tenggara Barat | Sen, 28 Des, 12.35 – Sen, 28 Des, 15.00 | Sen, 28 Des, 13.12 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Riau | Riau | Sen, 28 Des, 12.40 – Sen, 28 Des, 15.00 | Sen, 28 Des, 13.12 |
 
 ---
 
