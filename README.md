@@ -2,8 +2,8 @@
 
 > Monitor real-time peringatan dini cuaca ekstrem dari **BMKG** (nowcast, 0–6 jam ke depan). Data diambil otomatis setiap 10 menit dari API publik BMKG, ditampilkan langsung di README ini, dan dikirim ke Discord webhook jika ada peringatan baru.
 
-🕒 **Update terakhir:** Jumat, 01 Januari 2027 pukul 23.00.13
-📊 **Peringatan aktif saat ini:** 19
+🕒 **Update terakhir:** Sabtu, 02 Januari 2027 pukul 05.09.05
+📊 **Peringatan aktif saat ini:** 9
 📜 **Riwayat peringatan terakhir:** 20
 
 ---
@@ -12,25 +12,15 @@
 
 | Severity | Urgency | Headline & Wilayah | Durasi (WIB) |
 | --- | --- | --- | --- |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Kalimantan Selatan**<br>📍 Kalimantan Selatan<br>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 23:40 WITA di sebagian wilayah Kalimantan Selatan, khususnya di AMUNTAI SELATAN, AMUNTAI...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CKS/2027/01/01/infografis.jpg) | Jum, 1 Jan, 22.40 – Sab, 2 Jan, 02.00 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Kalimantan Tengah**<br>📍 Kalimantan Tengah<br>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 22:40 WIB di sebagian wilayah Kalimantan Tengah, khususnya di BANUA LIMA, DUSUN HILIR, D...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CKG/2027/01/01/infografis.jpg) | Jum, 1 Jan, 22.40 – Sab, 2 Jan, 01.00 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Jambi**<br>📍 Jambi<br>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 22:20 WIB di sebagian wilayah Jambi, khususnya di BATHIN II PELAYANG, BATHIN III ULU, GU...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CJI/2027/01/01/infografis.jpg) | Jum, 1 Jan, 22.20 – Sab, 2 Jan, 02.20 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Sulawesi Tenggara**<br>📍 Sulawesi Tenggara<br>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 23:30 WITA di sebagian wilayah Sulawesi Tenggara, khususnya di ABELI, ANGGALOMOARE, BARU...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CST/2027/01/01/infografis.jpg) | Jum, 1 Jan, 22.30 – Sab, 2 Jan, 01.30 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Sumatera Utara**<br>📍 Sumatera Utara<br>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 22:30 WIB di sebagian wilayah Sumatera Utara, khususnya di BAHOROK, BATANG SERANGAN, BES...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CSU/2027/01/01/infografis.jpg) | Jum, 1 Jan, 22.30 – Sab, 2 Jan, 01.30 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Sumatera Barat**<br>📍 Sumatera Barat<br>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 22:00 WIB di sebagian wilayah Sumatera Barat, khususnya di AKABILURU, AMPEK ANGKEK, AMPE...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CSB/2027/01/01/infografis.jpg) | Jum, 1 Jan, 22.00 – Sab, 2 Jan, 00.30 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Sulawesi Tengah**<br>📍 Sulawesi Tengah<br>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 22:52 WITA di sebagian wilayah Sulawesi Tengah, khususnya di BAHODOPI, KULAWI, LEMBO, LI...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CSG/2027/01/01/infografis.jpg) | Jum, 1 Jan, 21.52 – Sab, 2 Jan, 00.00 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Nusa Tenggara Barat**<br>📍 Nusa Tenggara Barat<br>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 22:45 WITA di sebagian wilayah Nusa Tenggara Barat, khususnya di CAKRANEGARA, DOMPU, GER...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CNB/2027/01/01/infografis.jpg) | Jum, 1 Jan, 21.45 – Sab, 2 Jan, 00.20 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Papua Pegunungan**<br>📍 Papua Pegunungan<br>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 23:40 WIT di sebagian wilayah Papua Pegunungan, khususnya di ABENAHO, AIRGARAM, ANAWI, A...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CPP/2027/01/01/infografis.jpg) | Jum, 1 Jan, 21.40 – Sab, 2 Jan, 02.00 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Kep. Riau**<br>📍 Kep. Riau<br>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 21:36 WIB di sebagian wilayah Kep. Riau, khususnya di MIDAI, SERASAN TIMUR, SIANTAN SELA...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CKR/2027/01/01/infografis.jpg) | Jum, 1 Jan, 21.36 – Jum, 1 Jan, 23.53 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Riau**<br>📍 Riau<br>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 21:25 WIB di sebagian wilayah Riau, khususnya di BANGKINANG, BANGKINANG KOTA, BANGKO, BA...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CRU/2027/01/01/infografis.jpg) | Jum, 1 Jan, 21.25 – Sab, 2 Jan, 00.30 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Kalimantan Utara**<br>📍 Kalimantan Utara<br>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 22:20 WITA di sebagian wilayah Kalimantan Utara, khususnya di KAYAN HILIR, LUMBIS, MALIN...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CKU/2027/01/01/infografis.jpg) | Jum, 1 Jan, 21.20 – Jum, 1 Jan, 23.30 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Kalimantan Barat**<br>📍 Kalimantan Barat<br>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 21:15 WIB di sebagian wilayah Kalimantan Barat, khususnya di BUNUT HULU, MENTEBAH. Kondi...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CKB/2027/01/01/infografis.jpg) | Jum, 1 Jan, 21.15 – Sab, 2 Jan, 00.35 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Papua**<br>📍 Papua<br>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 23:10 WIT di sebagian wilayah Papua, khususnya di ANGKAISERA, BENUKI, DEMBA, DEPAPRE, IN...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CPU/2027/01/01/infografis.jpg) | Jum, 1 Jan, 21.10 – Jum, 1 Jan, 23.10 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Bali**<br>📍 Bali<br>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 22:00 WITA di sebagian wilayah Bali, khususnya di SALAMADEG TIMUR. Kondisi ini berpotens...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CBL/2027/01/01/infografis.jpg) | Jum, 1 Jan, 21.00 – Jum, 1 Jan, 22.59 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Jawa Timur**<br>📍 Jawa Timur<br>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 21:00 WIB di sebagian wilayah Jawa Timur, khususnya di AROSBAYA, BATU PUTIH, DASUK, KLAM...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CJT/2027/01/01/infografis.jpg) | Jum, 1 Jan, 21.00 – Jum, 1 Jan, 23.59 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Sulawesi Selatan**<br>📍 Sulawesi Selatan<br>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 22:00 WITA di sebagian wilayah Sulawesi Selatan, khususnya di ANGKONA, BAEBUNTA, BONE BO...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CSL/2027/01/01/infografis.jpg) | Jum, 1 Jan, 21.00 – Jum, 1 Jan, 23.00 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Aceh**<br>📍 Aceh<br>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 20:20 WIB di sebagian wilayah Aceh, khususnya di ARONGAN LAMBALEK, BABAH ROT, BABUL RAHM...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CAH/2027/01/01/infografis.jpg) | Jum, 1 Jan, 20.20 – Sab, 2 Jan, 01.55 |
-| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Papua Tengah**<br>📍 Papua Tengah<br>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 22:05 WIT di sebagian wilayah Papua Tengah, khususnya di AGIMUGA, AMAR, IWAKA, JITA, KUA...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CPT/2027/01/01/infografis.jpg) | Jum, 1 Jan, 20.05 – Jum, 1 Jan, 23.15 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Gorontalo**<br>📍 Gorontalo<br>Hujan lebat disertai petir akan terjadi pada 02 January 2027, 06:06 WITA di sebagian wilayah Gorontalo, khususnya di SUMALATA TIMUR. Kondisi ini berpo...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CGT/2027/01/02/infografis.jpg) | Sab, 2 Jan, 05.06 – Sab, 2 Jan, 07.06 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Kalimantan Timur**<br>📍 Kalimantan Timur<br>Hujan lebat disertai petir akan terjadi pada 02 January 2027, 06:00 WITA di sebagian wilayah Kalimantan Timur, khususnya di BIATAN, BONGAN, JEMPANG, M...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CKT/2027/01/02/infografis.jpg) | Sab, 2 Jan, 05.00 – Sab, 2 Jan, 07.30 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Jawa Barat**<br>📍 Jawa Barat<br>Hujan lebat disertai petir akan terjadi pada 02 January 2027, 04:20 WIB di sebagian wilayah Jawa Barat, khususnya di CIBEUREUM, KARANG KANCANA. Kondis...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CJB/2027/01/02/infografis.jpg) | Sab, 2 Jan, 04.20 – Sab, 2 Jan, 06.30 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Sulawesi Tenggara**<br>📍 Sulawesi Tenggara<br>Hujan lebat disertai petir akan terjadi pada 02 January 2027, 05:30 WITA di sebagian wilayah Sulawesi Tenggara, khususnya di BATU ATAS, KADATUA, LANDA...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CST/2027/01/02/infografis.jpg) | Sab, 2 Jan, 04.30 – Sab, 2 Jan, 07.30 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Kalimantan Selatan**<br>📍 Kalimantan Selatan<br>Hujan lebat disertai petir akan terjadi pada 02 January 2027, 04:50 WITA di sebagian wilayah Kalimantan Selatan, khususnya di ARANIO, BATU AMPAR, BUMI...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CKS/2027/01/02/infografis.jpg) | Sab, 2 Jan, 03.50 – Sab, 2 Jan, 07.00 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Kep. Bangka Belitung**<br>📍 Kep. Bangka Belitung<br>Hujan lebat disertai petir akan terjadi pada 02 January 2027, 03:50 WIB di sebagian wilayah Kep. Bangka Belitung, khususnya di SIJUK, TANJUNG PANDAN. ...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CBB/2027/01/02/infografis.jpg) | Sab, 2 Jan, 03.50 – Sab, 2 Jan, 06.00 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Sulawesi Tengah**<br>📍 Sulawesi Tengah<br>Hujan lebat disertai petir akan terjadi pada 02 January 2027, 04:32 WITA di sebagian wilayah Sulawesi Tengah, khususnya di AMPIBABO, BALAESANG, BALAES...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CSG/2027/01/02/infografis.jpg) | Sab, 2 Jan, 03.32 – Sab, 2 Jan, 06.00 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Kalimantan Utara**<br>📍 Kalimantan Utara<br>Hujan lebat disertai petir akan terjadi pada 02 January 2027, 04:28 WITA di sebagian wilayah Kalimantan Utara, khususnya di LUMBIS, LUMBIS OGONG, MALI...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CKU/2027/01/02/infografis.jpg) | Sab, 2 Jan, 03.28 – Sab, 2 Jan, 06.00 |
+| 🟡 Moderate | ⚡ Immediate | **Hujan Lebat disertai Petir di Aceh**<br>📍 Aceh<br>Hujan lebat disertai petir akan terjadi pada 02 January 2027, 02:10 WIB di sebagian wilayah Aceh, khususnya di ARONGAN LAMBALEK, BABAH ROT, BABUL MAKM...<br>🗺️ [Lihat Infografik](https://nowcasting.bmkg.go.id/infografis/CAH/2027/01/02/infografis.jpg) | Sab, 2 Jan, 02.10 – Sab, 2 Jan, 06.55 |
 
 ---
 
@@ -38,6 +28,15 @@
 
 | Severity | Headline | Provinsi | Periode Berlaku | Terdeteksi |
 | --- | --- | --- | --- | --- |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Aceh | Aceh | Sab, 2 Jan, 02.10 – Sab, 2 Jan, 06.55 | Sab, 2 Jan, 05.09 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Kalimantan Utara | Kalimantan Utara | Sab, 2 Jan, 03.28 – Sab, 2 Jan, 06.00 | Sab, 2 Jan, 05.09 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Sulawesi Tengah | Sulawesi Tengah | Sab, 2 Jan, 03.32 – Sab, 2 Jan, 06.00 | Sab, 2 Jan, 05.09 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Kalimantan Selatan | Kalimantan Selatan | Sab, 2 Jan, 03.50 – Sab, 2 Jan, 07.00 | Jum, 1 Jan, 23.00 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Sulawesi Tenggara | Sulawesi Tenggara | Sab, 2 Jan, 04.30 – Sab, 2 Jan, 07.30 | Sab, 2 Jan, 05.09 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Kep. Bangka Belitung | Kep. Bangka Belitung | Sab, 2 Jan, 03.50 – Sab, 2 Jan, 06.00 | Sab, 2 Jan, 05.09 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Jawa Barat | Jawa Barat | Sab, 2 Jan, 04.20 – Sab, 2 Jan, 06.30 | Sab, 2 Jan, 05.09 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Kalimantan Timur | Kalimantan Timur | Sab, 2 Jan, 05.00 – Sab, 2 Jan, 07.30 | Sab, 2 Jan, 05.09 |
+| 🟡 Moderate | Hujan Lebat disertai Petir di Gorontalo | Gorontalo | Sab, 2 Jan, 05.06 – Sab, 2 Jan, 07.06 | Sab, 2 Jan, 05.09 |
 | 🟡 Moderate | Hujan Lebat disertai Petir di Sulawesi Selatan | Sulawesi Selatan | Jum, 1 Jan, 21.00 – Jum, 1 Jan, 23.00 | Jum, 1 Jan, 23.00 |
 | 🟡 Moderate | Hujan Lebat disertai Petir di Jawa Timur | Jawa Timur | Jum, 1 Jan, 21.00 – Jum, 1 Jan, 23.59 | Jum, 1 Jan, 23.00 |
 | 🟡 Moderate | Hujan Lebat disertai Petir di Bali | Bali | Jum, 1 Jan, 21.00 – Jum, 1 Jan, 22.59 | Jum, 1 Jan, 23.00 |
@@ -49,15 +48,6 @@
 | 🟡 Moderate | Hujan Lebat disertai Petir di Papua Pegunungan | Papua Pegunungan | Jum, 1 Jan, 21.40 – Sab, 2 Jan, 02.00 | Jum, 1 Jan, 23.00 |
 | 🟡 Moderate | Hujan Lebat disertai Petir di Nusa Tenggara Barat | Nusa Tenggara Barat | Jum, 1 Jan, 21.45 – Sab, 2 Jan, 00.20 | Jum, 1 Jan, 23.00 |
 | 🟡 Moderate | Hujan Lebat disertai Petir di Sulawesi Tengah | Sulawesi Tengah | Jum, 1 Jan, 21.52 – Sab, 2 Jan, 00.00 | Jum, 1 Jan, 23.00 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Sumatera Utara | Sumatera Utara | Jum, 1 Jan, 22.30 – Sab, 2 Jan, 01.30 | Jum, 1 Jan, 23.00 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Sulawesi Tenggara | Sulawesi Tenggara | Jum, 1 Jan, 22.30 – Sab, 2 Jan, 01.30 | Jum, 1 Jan, 23.00 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Kalimantan Tengah | Kalimantan Tengah | Jum, 1 Jan, 22.40 – Sab, 2 Jan, 01.00 | Jum, 1 Jan, 23.00 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Kalimantan Selatan | Kalimantan Selatan | Jum, 1 Jan, 22.40 – Sab, 2 Jan, 02.00 | Jum, 1 Jan, 23.00 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Papua Tengah | Papua Tengah | Jum, 1 Jan, 20.05 – Jum, 1 Jan, 23.15 | Jum, 1 Jan, 23.00 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Aceh | Aceh | Jum, 1 Jan, 20.20 – Sab, 2 Jan, 01.55 | Jum, 1 Jan, 23.00 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Sumatera Barat | Sumatera Barat | Jum, 1 Jan, 22.00 – Sab, 2 Jan, 00.30 | Jum, 1 Jan, 23.00 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Jambi | Jambi | Jum, 1 Jan, 22.20 – Sab, 2 Jan, 02.20 | Jum, 1 Jan, 23.00 |
-| 🟡 Moderate | Hujan Lebat disertai Petir di Sulawesi Tengah | Sulawesi Tengah | Jum, 1 Jan, 11.33 – Jum, 1 Jan, 15.00 | Jum, 1 Jan, 14.30 |
 
 ---
 
